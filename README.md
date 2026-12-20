@@ -32,7 +32,7 @@ Turn any image or video into its color palette in one click. K-Means clustering 
 <td width="50%" valign="top">
 
 ### 🧩 [NeuroFinder Processing Tool](https://github.com/yegermaster/NeuroFinder_Update_Tool)
-A drag-and-drop desktop tool that keeps BrainstormIL's map of Israeli neurotech companies up to date, replacing hours of manual merging.
+A drag-and-drop desktop tool that keeps BrainstormIL's map of Israeli neurotech companies up to date, replacing slow manual merging of company data.
 
 `Python` `pandas` `CustomTkinter` `APIs`
 <br/>**[↗ NeuroFinder website](https://www.brainstormil.com/neuro-finder)**
