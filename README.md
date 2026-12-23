@@ -9,9 +9,20 @@ M.A. in HCI, Reichman University (in progress) · B.A. in Philosophy and Cogniti
 
 ---
 
-## 🟢 Live
+## 🟢 Live: open them and try
 
 <table>
+<tr>
+<td width="55%"><a href="https://yegermaster.github.io/Introduction-to-Diffusion-Models/"><img src="assets/diffusion-live.jpg" alt="Interactive diffusion demo" width="100%"/></a></td>
+<td valign="middle">
+
+### [How AI draws, in one slider](https://yegermaster.github.io/Introduction-to-Diffusion-Models/)
+Watch a photo dissolve into noise and come back. The idea behind DALL·E, built from scratch for my cognitive-science seminar. **Since 2024.**
+
+**[▶ Try it](https://yegermaster.github.io/Introduction-to-Diffusion-Models/)** · [Code](https://github.com/yegermaster/Introduction-to-Diffusion-Models)
+
+</td>
+</tr>
 <tr>
 <td width="55%"><a href="https://www.brainstormil.com/neuro-finder"><img src="assets/neurofinder-live.jpg" alt="NeuroFinder, live on BrainstormIL" width="100%"/></a></td>
 <td valign="middle">
@@ -24,6 +35,14 @@ The map of Israel's neurotech companies, kept up to date with [my data tool](htt
 </td>
 </tr>
 </table>
+
+---
+
+## 🛠 Deadle: how a game grew up, 2024 → today
+
+<a href="projects/deadle/"><img src="assets/deadle-evolution.jpg" alt="Deadle from the first web version in 2024 to today's app" width="100%"/></a>
+
+A daily game: guess a famous person who has died, from clues. It started as a Python website and was rebuilt as a mobile app with 40,778 people to guess. Launching 2027. **[See every version →](projects/deadle/)**
 
 ---
 
