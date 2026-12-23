@@ -24,6 +24,17 @@ Watch a photo dissolve into noise and come back. The idea behind DALL·E, built 
 </td>
 </tr>
 <tr>
+<td width="55%"><a href="https://huggingface.co/spaces/yegermaster/Dominant_Colors"><img src="assets/dominant-colors-live.jpg" alt="Dominant Colors app: a picture and its five main colors" width="100%"/></a></td>
+<td valign="middle">
+
+### [Dominant Colors](https://huggingface.co/spaces/yegermaster/Dominant_Colors)
+Drop in a photo or a video and see the few colors that make it up, with exact values. Tap an example to try it in one click.
+
+**[▶ Try it](https://huggingface.co/spaces/yegermaster/Dominant_Colors)** · [Code](https://github.com/yegermaster/dominant_color)
+
+</td>
+</tr>
+<tr>
 <td width="55%"><a href="https://www.brainstormil.com/neuro-finder"><img src="assets/neurofinder-live.jpg" alt="NeuroFinder, live on BrainstormIL" width="100%"/></a></td>
 <td valign="middle">
 
